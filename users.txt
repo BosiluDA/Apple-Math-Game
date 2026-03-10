@@ -1,0 +1,3 @@
+bosilu:$2a$10$IjIRmXqivmMzQHkM31fNIu6ZTopVmiHHxM1l1zizz4IcPxQiQeK8.
+roman:$2a$10$tQq9OTrA5cPeEjurMJkCQOj6gAip6QzyA9OBLAELgBCb0f5Sslnhi
+John:$2a$10$jf6CKr7V1KTdrkaduxW9zecEKNXk7Tb6MELkTIfB/Po1eTMMH4cEm
